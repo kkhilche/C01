@@ -12,7 +12,7 @@
 
 #include <unistd.h>
 
-void	swap(int *a, int *b)
+void	ft_swap(int *a, int *b)
 {
 	int	temp;
 
@@ -25,7 +25,7 @@ int	main(void)
 {
 	int	x = 42;
 	int	y = 99;
-	swap(&x, &y);
+	ft_swap(&x, &y);
 	return (0);
 }
 */
