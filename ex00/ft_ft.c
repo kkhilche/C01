@@ -6,7 +6,7 @@
 /*   By: kkhilche <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/13 18:47:01 by kkhilche          #+#    #+#             */
-/*   Updated: 2026/05/13 18:47:05 by kkhilche         ###   ########.fr       */
+/*   Updated: 2026/05/19 12:21:56 by kkhilche         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include <unistd.h>
@@ -15,7 +15,7 @@ void	ft_ft(int *nbr)
 {
 	*nbr = 42;
 }
-/* 
+ /*
 int	main(void)
 {
 	int	number;
@@ -24,5 +24,4 @@ int	main(void)
 	ft_ft(&number);
 	write(1, "42\n", 3);
 	return (0);
-}
-*/
+}*/
